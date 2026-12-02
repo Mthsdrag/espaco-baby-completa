@@ -390,4 +390,130 @@
             <h3>Presentes & Mimos</h3>
             <p>Ajudamos você a escolher o tamanho certo e montamos opções encantadoras para presentear.</p>
           </div>
-          <a class="btn-small js-whats" data
+          <a class="btn-small js-whats" data-msg="Olá! Estou procurando uma opção de presente na Espaço Baby." href="#" target="_blank">Pedir Sugestões →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferenciais" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Por que as famílias amam a Espaço Baby</h2>
+        <p>Atendimento próximo para facilitar a rotina das mamães e papais</p>
+      </div>
+      <div class="grid-4">
+        <div class="feat-card">
+          <h3>📱 Atendimento no WhatsApp</h3>
+          <p>Enviamos fotos, modelos e tamanhos disponíveis direto no seu celular para você escolher com calma.</p>
+        </div>
+        <div class="feat-card">
+          <h3>🤍 Qualidade & Conforto</h3>
+          <p>Trabalhamos com peças selecionadas, tecidos suaves e acabamento caprichado.</p>
+        </div>
+        <div class="feat-card">
+          <h3>🎁 Dica de Presente</h3>
+          <p>Não sabe qual tamanho levar? Nossa equipe ajuda a acertar em cheio no presente.</p>
+        </div>
+        <div class="feat-card">
+          <h3>💳 Facilidade no Pagamento</h3>
+          <p>Opções práticas para montar o enxoval ou renovar o guarda-roupa sem aperto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avaliacoes">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Quem compra, recomenda</h2>
+        <p>O carinho das famílias que vestem nossos looks</p>
+      </div>
+      <div class="grid-3">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Montei boa parte do enxoval do meu bebê lá! Roupas super macias e um atendimento cheio de paciência e carinho."</p>
+          <span class="author">— Mamãe Cliente</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Sempre que preciso de um presente de chá de bebê ou aniversário eu chamo no WhatsApp. Me mandam as fotos e já reservam."</p>
+          <span class="author">— Cliente da Loja</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Peças lindas, ótimo caimento e preço justo. Vale muito a pena conhecer a loja!"</p>
+          <span class="author">— Cliente da Loja</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="localizacao" class="alt-bg">
+    <div class="container">
+      <div class="loc-box">
+        <div class="loc-info">
+          <h2>Venha nos Visitar</h2>
+          <div class="loc-item">
+            <strong>📍 Endereço</strong>
+            <span id="txt-endereco">Itapetininga – SP</span>
+          </div>
+          <div class="loc-item">
+            <strong>🕒 Horário de Funcionamento</strong>
+            <span id="txt-horario">Segunda a Sexta: 9h às 18h | Sábado: 9h às 13h</span>
+          </div>
+          <div class="loc-item">
+            <strong>💬 WhatsApp</strong>
+            <span id="txt-whats">(15) 99999-9999</span>
+          </div>
+          <div class="loc-actions">
+            <a class="btn btn-whats js-whats" data-msg="Olá! Gostaria de falar com a Espaço Baby." href="#" target="_blank">
+              💬 Chamar no WhatsApp
+            </a>
+            <a id="btn-insta" class="btn btn-outline" href="https://instagram.com" target="_blank">
+              📸 Instagram
+            </a>
+          </div>
+        </div>
+        <div>
+          <iframe id="mapa-iframe" class="map-frame" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=Espa%C3%A7o%20Baby%20Itapetininga%20SP&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Espaço Baby</strong> • Enxoval, Moda Bebê e Infantil</p>
+    <p style="margin-top: 6px; font-size: 12px; opacity: 0.75;">Prévia da Página Completa desenvolvida exclusivamente para a Espaço Baby</p>
+  </footer>
+
+  <a class="float-whats js-whats" data-msg="Olá! Vim pela página da Espaço Baby!" href="#" target="_blank">
+    💬 WhatsApp
+  </a>
+
+  <!-- =========================================================
+       EDITE APENAS OS DADOS ABAIXO COM AS INFORMAÇÕES DA LOJA
+  ========================================================== -->
+  <script>
+    const DADOS = {
+      whatsappNumero: "5515999999999", // Cole o WhatsApp da Espaço Baby (só números, com 5515)
+      whatsappExibido: "(15) 99999-9999", // Como o número aparece escrito na tela
+      endereco: "Espaço Baby, Itapetininga - SP", // Cole o endereço exato da loja
+      horario: "Segunda a Sexta: 9h às 18h | Sábado: 9h às 13h", // Ajuste se precisar
+      instagram: "https://instagram.com/" // Cole o link do Instagram da loja (se tiver)
+    };
+
+    document.querySelectorAll(".js-whats").forEach(el => {
+      const msg = encodeURIComponent(el.dataset.msg || "Olá!");
+      el.href = `https://wa.me/${DADOS.whatsappNumero}?text=${msg}`;
+    });
+    document.getElementById("txt-endereco").textContent = DADOS.endereco;
+    document.getElementById("txt-horario").textContent = DADOS.horario;
+    document.getElementById("txt-whats").textContent = DADOS.whatsappExibido;
+    document.getElementById("btn-insta").href = DADOS.instagram;
+    document.getElementById("mapa-iframe").src =
+      `https://maps.google.com/maps?q=${encodeURIComponent(DADOS.endereco)}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
+  </script>
+
+</body>
+</html>
